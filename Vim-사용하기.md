@@ -1,6 +1,14 @@
+## 기본 개념
+
 ## 기본 기능
+* 뒤로 가기, 앞으로 가기
+    * 뒤로 가기 : `u`
+    * 앞으로 가기 : `ctrl + r`
+* 복사, 붙여넣기(Visual)
+    * 시작위치에서 v를 눌러 Visual mode를 들어간 후 드래그 하고 y(yank)를 누르면 복사가 된다.
+    * 편집모드에서 원하는 위치에 커서를 두고 p(paste)를 누르면 붙여넣어진다.
 
 ## 추가 쓸 만한 기능들
-* 문자열 바꾸기
+* 문자열 검색 및 바꾸기
     * `:(range)s/src/dst/option`
     * 자세한 문법은 [[여기](https://github.com/kaonmir/Linux_Server/blob/master/vim%20search_and_replace.md)] 참조
