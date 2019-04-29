@@ -17,7 +17,7 @@
 * 파일 내 검색
     * `/문자열`
     * n과 shift+n으로 이동한다.
-    * [정규표현식](https://github.com/kaonmir/Linux_Server/blob/master/%EC%A0%95%EA%B7%9C%ED%91%9C%ED%98%84%EC%8B%9D(%EC%9E%91%EC%84%B1%EC%9A%94%EB%A7%9D).md)을 통해 검색할 수 있다
+    * [정규표현식](https://github.com/kaonmir/Linux_Server/blob/master/%EC%A0%95%EA%B7%9C%ED%91%9C%ED%98%84%EC%8B%9D.md)을 통해 검색할 수 있다
 ## 추가 쓸 만한 기능들
 * 문자열 바꾸기
     * `:(range)s/src/dst/option`
