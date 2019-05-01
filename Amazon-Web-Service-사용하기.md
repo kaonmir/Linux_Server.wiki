@@ -18,7 +18,14 @@
 6. 이런 저런 정보가 뜨는데 그 중 밑 부분에 중요한 정보가 많습니다.
     * 퍼블릭 DNS(IPv4) : 실제 서버에 접속하는 데 필요한 DNS입니다
     * 프라이빗 IP
- 
 ### CMD로 리눅스 접속하기
  * 인스턴스 창의 '연결'을 누르시면 자세한 명령어가 나옵니다.
  * 자세한 건 [[여기](https://github.com/kaonmir/Linux_Server/blob/master/OpenSSH%EB%A1%9C%20%EC%95%84%EB%A7%88%EC%A1%B4%20%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0.md)] 참조
+### 키페어 없이 비밀번호로 AWS에 접속하기
+```bash
+$ sudo vim /etc/ssh/sshd_config
+vim에서 #PasswordAuthentication yes을 PasswordAuthentication yes로 바꾼다.
+
+$ sudo useradd -m [account]
+$ sudo passwd [account] 하고 비밀번호 입력
+```
