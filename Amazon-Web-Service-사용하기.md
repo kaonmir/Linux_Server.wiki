@@ -29,3 +29,4 @@ vim에서 #PasswordAuthentication yes을 PasswordAuthentication yes로 바꾼다
 $ sudo useradd -m [account]
 $ sudo passwd [account] 하고 비밀번호 입력
 ```
+* 이제 만든 계정으로 `ssh [account]@[public ip]`하면 된다.
